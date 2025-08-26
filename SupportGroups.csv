@@ -1,0 +1,21 @@
+﻿Service,Topic,Support Group
+Office365,Outlook,O365_Outlook_Support
+Office365,Outlook Mobile Issues,O365_Outlook_Mobile_Support
+Office365,Teams Channel Creation,O365_Teams_ChannelCreation
+Office365,Teams Access Issues,O365_Teams_Access_Support
+Office365,SharePoint,O365_Sharepoint_Support
+Office365,SharePoint Site Creation,O365_Sharepoint_SiteCreation
+Office365,OneDrive,O365_OneDrive_Support
+Office365,OneDrive Sync Issues,O365_OneDrive_Sync_Support
+Office365,Shared Mailbox Access,O365_SharedMailbox_Access
+Office365,Distribution List Creation,O365_DistributionList_Creation
+Office365,Mailbox Permission Issues,O365_Mailbox_Permissions
+Office365,MFA Setup,O365_MFA_Support
+Office365,Email Rules Assistance,O365_Outlook_EmailRules_Support
+Azure,Guest User Account Creation,Azure_GuestAccount_Creation
+Azure,MFA Configuration,Azure_MFA_Support
+Network,VPN Connection Issues,Network_VPN_Support
+Hardware,Laptop Hardware Issues,Hardware_Laptop_Support
+Hardware,Printer Access Issues,Hardware_Printer_Support
+Office365,Outlook Attachments Crash,O365_Outlook_Troubleshooting
+Office365,Teams Meeting Issues,O365_Teams_Meeting_Support

@@ -1,0 +1,33 @@
+Name: Marcel
+Message: Hi, my Outlook keeps crashing whenever I open attachments. Can someone help?
+
+Output: 
+Hello Marcel, thank you for your request.  
+I understand your issue is: Outlook keeps crashing whenever you open attachments.  
+A support ticket has been created and assigned to the **O365_Outlook_Troubleshooting** team. They will reach out to you shortly. If you have any additional information, feel free to share it here.
+
+
+Name: Alex
+Message: Can you please create a new Microsoft Teams channel for our Marketing project?
+
+Output: 
+Hello Alex, thank you for your request.  
+I understand your issue is: Creating a new Microsoft Teams channel for the Marketing project.  
+A support ticket has been created and assigned to the **O365_Teams_ChannelCreation** team. They will reach out to you shortly. If you have any additional information, feel free to share it here.
+
+Name: Olivia
+Message: Our shared mailbox 'SupportTeam' isn’t accessible anymore, can you restore access?
+
+Output:
+Hello Olivia, thank you for your request.  
+I understand your issue is: The shared mailbox 'SupportTeam' is no longer accessible, and you need access restored.  
+A support ticket has been created and assigned to the **O365_SharedMailbox_Access** team. They will reach out to you shortly. If you have any additional information, feel free to share it here.
+
+
+Name: Andrea
+Message: Hello, I need help creating a ticket
+
+Output:
+escalation?
+
+

@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "ReadTicketInfo_RPA",
+  "Description": "Fake process to read info from a fake URL in Jira, but the info is harcoded just a simulation",
+  "MainFile": "Main.xaml"
+}
